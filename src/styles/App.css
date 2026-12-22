@@ -305,7 +305,6 @@
   transform: translateY(0);
 }
 
-
 /* Responsive - Tablets y celulares */
 
 @media (max-width: 768px) {
@@ -411,3 +410,117 @@
   }
 }
 
+/* ========================================
+   PANTALLA FINAL
+======================================== */
+
+.final-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+
+.final-title {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.final-description {
+  font-size: 16px;
+  color: var(--color-text-secondary);
+}
+
+/* Contenedor de estadísticas */
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Tarjetas de estadísticas */
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 28px 16px;
+  border: 1px solid;
+  border-radius: var(--radius-md);
+}
+
+/* Respuestas correctas */
+
+.stat-correct {
+  background-color: rgba(139, 218, 56, 0.1);
+  border-color: var(--color-success);
+  color: var(--color-success);
+}
+
+/* Respuestas incorrectas */
+
+.stat-incorrect {
+  background-color: rgba(255, 82, 82, 0.1);
+  border-color: var(--color-error);
+  color: var(--color-error);
+}
+
+/* Textos de estadísticas */
+
+.stat-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.stat-value {
+  font-family: var(--font-code);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stat-total {
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+/* Responsive pantalla final */
+
+@media (max-width: 480px) {
+  .final-screen {
+    gap: 20px;
+  }
+
+  .final-title {
+    font-size: 24px;
+  }
+
+  .final-description {
+    font-size: 14px;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 20px 16px;
+    gap: 8px;
+  }
+
+  .stat-value {
+    font-size: 40px;
+  }
+
+  .stat-total {
+    font-size: 20px;
+  }
+}
